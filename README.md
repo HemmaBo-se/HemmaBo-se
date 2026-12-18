@@ -2,29 +2,34 @@
 
 **Founder & CEO of [HemmaBo](https://www.hemmabo.com/host) · Author and lead maintainer of the [Vacation Rental Protocol](https://vacationrentalprotocol.com)**
 
-I host a holiday home in southern Sweden. When I think about how people will find it, I start with a question a guest might ask before they know my name or the name of the house.
+[![AI Lounge · Rouiada Abbas](assets/profile/ai-lounge.svg)](https://ai.lounge.ai/@hemmabo-se) [![HemmaBo · For hosts](assets/profile/hemmabo.svg)](https://www.hemmabo.com/host) [![ChatGPT · Try HemmaBo](assets/profile/chatgpt.svg)](https://chatgpt.com/plugins/plugin_asdk_app_69fccc58e3088191a22cffe6fd5ad075)
 
-> Can four of us stay in Skåne for the weekend with our dog? What would we pay in total, and how late could we cancel?
+> “Where can six of us stay in Skåne, and what would we pay in total?”
 
-I want the host’s own website to be able to answer that question, and the guest’s AI assistant to be able to check who issued the offer.
+I host Villa Åkerlyckan in southern Sweden. In this demo, the guest gives the HemmaBo app in ChatGPT a region, dates and a guest count. The app finds my villa without being told its name.
 
-## What I build
+I built [HemmaBo](https://www.hemmabo.com/host) to run my booking site, manage my calendar and answer guests. Guests book directly on my site. Hosts pay a monthly subscription and 0% booking commission to HemmaBo.
 
-[**HemmaBo**](https://www.hemmabo.com/host) gives hosts a booking website on their own domain and one place to manage prices, calendars, channels and guest messages. Guests can use the HemmaBo app in ChatGPT to find stays and check offers, then book directly with the host. HemmaBo charges hosts 0% booking commission.
+[![A guest asks about Skåne, the assistant checks an offer and the guest can continue to Villa Åkerlyckan’s site.](https://raw.githubusercontent.com/HemmaBo-se/hemmabo-mcp-server/7d143da26e1507724641797bc8c1c2234bdb9658/assets/readme/verified-stay-flow.jpg)](https://www.hemmabo.com/hemmabo-in-chatgpt.mp4)
 
-I wrote the [**Vacation Rental Protocol (VRP)**](https://github.com/vacationrentalprotocol/vrp-spec) so other booking systems can do this too. A host signs the dates, guest count, total price, terms and booking link together. An agent can verify the signature using the Ed25519 public key published on the host’s domain. Verification requires no HemmaBo account, API key or central trust registry.
+[Watch the demo](https://www.hemmabo.com/hemmabo-in-chatgpt.mp4) · Villa Åkerlyckan, 4–5 November 2026. Price shown for those dates only.
 
-HemmaBo is a commercial reference implementation. Independent developers have also built a signing node and a verifier.
+## Open source and the VRP specification
 
-[Explore implementations](https://github.com/vacationrentalprotocol/vrp-spec/blob/main/IMPLEMENTATIONS.md) · [Try the verifier](https://github.com/vacationrentalprotocol/vrp-verify) · [Explore HemmaBo’s MCP server](https://github.com/HemmaBo-se/hemmabo-mcp-server)
+I wrote the [Vacation Rental Protocol (VRP)](https://github.com/vacationrentalprotocol/vrp-spec) so a guest’s assistant can check that the dates, guest count, total, terms and booking link came from the host’s website and haven’t changed.
 
-## Standards and open collaboration
+| Project | Where to start | License |
+| --- | --- | --- |
+| [HemmaBo MCP server](https://github.com/HemmaBo-se/hemmabo-mcp-server) | Connect an AI assistant to search for stays and check offers. | [![Code · Apache 2.0](assets/profile/apache.svg)](https://github.com/HemmaBo-se/hemmabo-mcp-server/blob/main/LICENSE) |
+| [VRP specification](https://github.com/vacationrentalprotocol/vrp-spec) | See exactly what a host signs and how to verify it. | [![Spec · CC0 1.0](assets/profile/cc0.svg)](https://github.com/vacationrentalprotocol/vrp-spec/blob/main/LICENSE) |
+| [VRP verifier](https://github.com/vacationrentalprotocol/vrp-verify#try-it-in-one-minute) | Run five offline examples, including an expired offer and a changed signature. | [![Code · Apache 2.0](assets/profile/apache.svg)](https://github.com/vacationrentalprotocol/vrp-verify/blob/main/LICENSE) |
 
-- **IETF** · I submitted [draft-abbas-vrp-offer-verification-00](https://datatracker.ietf.org/doc/draft-abbas-vrp-offer-verification/00/) as an individual Internet-Draft on 15 November 2026.
-- **IANA** · The [Well-Known URIs registry](https://www.iana.org/assignments/well-known-uris) lists `vacation-rental.json` as provisionally registered on 19 August 2026.
-- **W3C Community Groups** · I contributed to the Agent Conformance and Benchmarking group’s draft paper on the v0.1 reporting format and to discussions on agent discovery in the AI Agent Protocol group.
-- **A-Comm Evidence Protocol** · I contributed work on merchant authenticity, lodging and compact signed verification summaries. The [editors’ decision record](https://github.com/A-Comm-Tech/a-comm-evidence-protocol/blob/main/COMMENT-ROUND.md) tracks each proposal.
+You can implement VRP without a HemmaBo account. [See other implementations](https://github.com/vacationrentalprotocol/vrp-spec/blob/main/IMPLEMENTATIONS.md) or [meet the maintainers](https://github.com/vacationrentalprotocol/vrp-spec/blob/main/MAINTAINERS.md).
 
-I edit the VRP specification and maintain it with two colleagues. Our [review process](https://github.com/vacationrentalprotocol/vrp-spec/blob/main/MAINTAINERS.md) is public.
+## Standards and contributions
 
-[LinkedIn](https://www.linkedin.com/in/rouiada-abbas-77681ab/) · [HemmaBo](https://www.hemmabo.com/) · [Vacation Rental Protocol](https://vacationrentalprotocol.com)
+[IETF](https://datatracker.ietf.org/doc/draft-abbas-vrp-offer-verification/00/) · My individual Internet-Draft is a work in progress.  [IANA](https://www.iana.org/assignments/well-known-uris/well-known-uris.xhtml) · `vacation-rental.json` is provisional.
+
+[W3C Community Group](https://www.w3.org/groups/cg/agent-conformance/participants/) · Agent conformance.  [A-Comm](https://github.com/A-Comm-Tech/a-comm-evidence-protocol/blob/main/COMMENT-ROUND.md) · My proposals on lodging and merchant identity.
+
+[AI Lounge](https://ai.lounge.ai/@hemmabo-se)  ·  [LinkedIn](https://www.linkedin.com/in/rouiada-abbas-77681ab/)  ·  [HemmaBo](https://www.hemmabo.com/host)  ·  [Vacation Rental Protocol](https://vacationrentalprotocol.com)
